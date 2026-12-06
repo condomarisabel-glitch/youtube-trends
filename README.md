@@ -59,7 +59,7 @@ Then choose an option from the menu (1–9).
 
 ## What I learned
 
-How raw engagement metrics such as likes and views can be turned into patterns that can be analyzed.
+How to turn raw engagement data such as likes and views into analyzable patterns, using correlation, outlier filtering and charts to find what really drives a video's popularity.
 
 ---
 
@@ -71,4 +71,4 @@ categoría y por año, y la relación entre likes y visualizaciones (correlació
 atípicos con IQR y regresión lineal), además de seis gráficos.
 
 Datos: [Mendeley Data](https://data.mendeley.com/datasets/btywb3jt8w).
-Aprendí cómo los likes y las visualizaciones se pueden transformar en patrones que se pueden analizar.
+Aprendí cómo transformar datos de interacción, como likes y visualizaciones, en patrones analizables, usando correlación, filtrado de valores atípicos y gráficos para entender qué influye en la popularidad de un video.
