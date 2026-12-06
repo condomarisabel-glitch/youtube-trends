@@ -42,7 +42,7 @@ From the included dataset (`youtube_top5000_metrics.csv`):
 `youtube_top5000_metrics.csv` contains 32 columns per video, including views, likes, comments,
 category, channel data, publication date and duration.
 
-Source: [COMPLETAR: where the dataset comes from]
+Source: [Mendeley Data](https://data.mendeley.com/datasets/btywb3jt8w)
 
 ## Run it locally
 
@@ -59,7 +59,7 @@ Then choose an option from the menu (1–9).
 
 ## What I learned
 
-[COMPLETAR]
+How raw engagement metrics such as likes and views can be turned into patterns that can be analyzed.
 
 ---
 
@@ -69,3 +69,6 @@ Análisis exploratorio de los 5000 videos más vistos de YouTube con Python, Num
 Desde un menú en consola se pueden ver los videos y canales más populares, el análisis por
 categoría y por año, y la relación entre likes y visualizaciones (correlación, filtrado de valores
 atípicos con IQR y regresión lineal), además de seis gráficos.
+
+Datos: [Mendeley Data](https://data.mendeley.com/datasets/btywb3jt8w).
+Aprendí cómo los likes y las visualizaciones se pueden transformar en patrones que se pueden analizar.
