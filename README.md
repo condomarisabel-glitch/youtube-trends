@@ -49,8 +49,8 @@ Source: [Mendeley Data](https://data.mendeley.com/datasets/btywb3jt8w)
 Requires Python 3.
 
 ```bash
-git clone https://github.com/condomarisabel-glitch/Youtube-Trends.git
-cd Youtube-Trends
+git clone https://github.com/condomarisabel-glitch/youtube-trends.git
+cd youtube-trends
 pip install -r requirements.txt
 python Youtube_Trends.py
 ```
